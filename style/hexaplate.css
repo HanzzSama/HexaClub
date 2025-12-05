@@ -1,0 +1,15 @@
+/* ====================================== */
+/* ============== Template ============== */
+/* ====================================== */
+.bold-85{font-weight: 850;}
+.bold-75{font-weight: 750;}
+.bold-65{font-weight: 650;}
+.bold-55{font-weight: 550;}
+.bold-45{font-weight: 450;}
+.txt-cap{text-transform: capitalize;}
+.txt-low{text-transform: lowercase;}
+.txt-up{text-transform: uppercase;}
+.mar{margin: 10px 12px;}
+.juscen{justify-content: center;}
+.wid-full{width: 100%;}
+strong{font-weight: 550;}
