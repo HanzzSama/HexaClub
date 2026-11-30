@@ -16,10 +16,10 @@ body{
     z-index: 10;
     display: flex;
     position: fixed;
+    background: #fff;
 }
 .main-nav>div{
     max-width: 85em;
-    background: #fff;
 }
 .nav-tittle{
     display: flex;
